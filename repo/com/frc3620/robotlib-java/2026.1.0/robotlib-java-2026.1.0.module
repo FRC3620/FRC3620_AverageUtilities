@@ -1,0 +1,100 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.frc3620",
+    "module": "robotlib-java",
+    "version": "2026.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "robotlib-java-2026.1.0.jar",
+          "url": "robotlib-java-2026.1.0.jar",
+          "size": 261,
+          "sha512": "4c85d8bee6f5affd50cfad24f13fb0eedf2acde298bd6dbcd782455be962ff2cdb002ecb657a3f766f960b61c7c8ece271cee0d2b7e0975d835162d8640005e8",
+          "sha256": "198876db463d74d54eb8779921a834ff51dffb58de01da446b66a495666a3143",
+          "sha1": "56976564fd9adaf58ed1e85b5d9b4c98799bc4d4",
+          "md5": "7ae76293a6292bba9cb35be4ce2d4ec6"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "robotlib-java-2026.1.0.jar",
+          "url": "robotlib-java-2026.1.0.jar",
+          "size": 261,
+          "sha512": "4c85d8bee6f5affd50cfad24f13fb0eedf2acde298bd6dbcd782455be962ff2cdb002ecb657a3f766f960b61c7c8ece271cee0d2b7e0975d835162d8640005e8",
+          "sha256": "198876db463d74d54eb8779921a834ff51dffb58de01da446b66a495666a3143",
+          "sha1": "56976564fd9adaf58ed1e85b5d9b4c98799bc4d4",
+          "md5": "7ae76293a6292bba9cb35be4ce2d4ec6"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "robotlib-java-2026.1.0-javadoc.jar",
+          "url": "robotlib-java-2026.1.0-javadoc.jar",
+          "size": 261,
+          "sha512": "956b13a28d402015b5e7dadf8bbe57530efff10c73839bd065394d03652d1e638d81162f3f98ad7ffb790ba94729037f4105876af05842cd7abd6d617ba762e1",
+          "sha256": "43987c8cb99a3a8a72e1f32b51dd831e9cc986362504097879791d2268b7858a",
+          "sha1": "f59ebe942a7e813394f5d8a532d289357de3afa3",
+          "md5": "11367913f1e44dc7d213f484495cee6d"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "robotlib-java-2026.1.0-sources.jar",
+          "url": "robotlib-java-2026.1.0-sources.jar",
+          "size": 685,
+          "sha512": "fd19806ce6929e65d90cc8dba27cbf57462ced72f4e490abeb7e2c86a74b91165f744aeb7a7feaca266e97621cb110fd0eed6b359684b0b0927a9554669bbecc",
+          "sha256": "ef1679de6bedf77ba2f309c3c977db8691748ef6393b546d18f0e12efa7209af",
+          "sha1": "e674b22820a9179abf2ee80d8b552c1ffedbc71c",
+          "md5": "974b264ba09e8ad3e362b02cc264ed81"
+        }
+      ]
+    }
+  ]
+}
